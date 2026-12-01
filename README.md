@@ -14,9 +14,9 @@
 | --- | --- | --- | --- |
 | 🔵 | **통합 전망** | 여러 기관의 수치를 나란히 놓고 비교 | 1 |
 | 🟢 | **기관 종합** | 한 기관이 2025~2026년에 낸 보고서를 한 흐름으로 | 10 |
-| 🟠 | **개별 보고서** | 보고서 한 편씩. 원문 링크와 조사 방법, 한계까지 | 27 |
+| 🟠 | **개별 보고서** | 보고서 한 편씩. 원문 링크와 조사 방법, 한계까지 | 31 |
 
-목록은 **원문 발행일 최신순**으로 정렬합니다. **매월 1일과 15일에 새 보고서를 검색해 자동으로 추가**하고 기존 페이지를 갱신합니다. 마지막 갱신은 2026-11-15입니다.
+목록은 **원문 발행일 최신순**으로 정렬합니다. **매월 1일과 15일에 새 보고서를 검색해 자동으로 추가**하고 기존 페이지를 갱신합니다. 마지막 갱신은 2026-12-01입니다.
 
 ---
 
@@ -24,13 +24,48 @@
 
 전체 지형을 한 장에 담았습니다.
 
-- `2026-11` [기업 AI 도입 현황 비교 (2025~2026)](docs/posts/2025-2026-enterprise-ai-adoption-research.html) · 기관 13곳 비교
+- `2026-11` [기업 AI 도입 현황 비교 (2025~2026)](docs/posts/2025-2026-enterprise-ai-adoption-research.html) · 기관 17곳 비교
 
 ---
 
 ## 🟢 기관 종합 · 🟠 개별 보고서
 
 기관별로 묶었고, 최근에 보고서를 낸 기관이 위에 옵니다. 보고서가 둘 이상인 기관에는 종합 정리가 함께 있습니다.
+
+### The Conference Board
+
+<sub>비영리 연구기관</sub>
+
+- `2026-11` [Conference Board AI와 인력 계획 (2026)](docs/posts/2026-11-conference-board-ai-workforce-planning.html)
+
+
+### IBM Institute for Business Value
+
+<sub>기술기업</sub>
+
+- `2026-11` [IBM Chief AI Officer Study 2026](docs/posts/2026-11-ibm-chief-ai-officer-study.html)
+- `2026-05` [IBM CEO Study 2026](docs/posts/2026-05-ibm-ceo-study.html)
+- `2025-05` [IBM CEO Study 2025](docs/posts/2025-05-ibm-ceo-study.html)
+- 🗂 **종합 정리:** [IBM 기업 AI 조사 (2025~2026)](docs/posts/2025-2026-ibm-ai-research.html)
+
+
+### OECD
+
+<sub>국제기구</sub>
+
+- `2026-11` [OECD Digital Economy and Society Outlook 2026](docs/posts/2026-11-oecd-digital-economy-outlook.html)
+
+
+### Gartner
+
+<sub>리서치</sub>
+
+- `2026-11` [가트너 고객 서비스 AI: 기대 ROI 달성 4%](docs/posts/2026-11-gartner-customer-service-ai-roi.html)
+- `2026-10` [가트너 2027 CIO 조사: AI 가치 13%](docs/posts/2026-10-gartner-cio-survey-ai-value.html)
+- `2026-07` [가트너 에이전틱 AI와 SaaS 지출 2,340억 달러](docs/posts/2026-07-gartner-agentic-saas-spend-at-risk.html)
+- `2025-06` [가트너 에이전틱 AI 프로젝트 취소 전망](docs/posts/2025-06-gartner-agentic-ai-project-cancellations.html)
+- 🗂 **종합 정리:** [가트너 기업 AI 조사와 전망 (2025~2026)](docs/posts/2025-2026-gartner-ai-research.html)
+
 
 ### Menlo Ventures
 
@@ -48,16 +83,6 @@
 - `2026-10` [Wharton–GBK The Adaptive Advantage (2026)](docs/posts/2026-10-wharton-gbk-adaptive-advantage.html)
 - `2025-10` [Wharton–GBK AI Adoption Report 2025](docs/posts/2025-10-wharton-gbk-ai-adoption-report.html)
 - 🗂 **종합 정리:** [Wharton–GBK 기업 AI 조사 (2025~2026)](docs/posts/2025-2026-wharton-gbk-ai-research.html)
-
-
-### Gartner
-
-<sub>리서치</sub>
-
-- `2026-10` [가트너 2027 CIO 조사: AI 가치 13%](docs/posts/2026-10-gartner-cio-survey-ai-value.html)
-- `2026-07` [가트너 에이전틱 AI와 SaaS 지출 2,340억 달러](docs/posts/2026-07-gartner-agentic-saas-spend-at-risk.html)
-- `2025-06` [가트너 에이전틱 AI 프로젝트 취소 전망](docs/posts/2025-06-gartner-agentic-ai-project-cancellations.html)
-- 🗂 **종합 정리:** [가트너 기업 AI 조사와 전망 (2025~2026)](docs/posts/2025-2026-gartner-ai-research.html)
 
 
 ### KPMG
@@ -121,15 +146,6 @@
 - 🗂 **종합 정리:** [마이크로소프트 업무 트렌드 조사 (2025~2026)](docs/posts/2025-2026-microsoft-work-trend-index.html)
 
 
-### IBM Institute for Business Value
-
-<sub>기술기업</sub>
-
-- `2026-05` [IBM CEO Study 2026](docs/posts/2026-05-ibm-ceo-study.html)
-- `2025-05` [IBM CEO Study 2025](docs/posts/2025-05-ibm-ceo-study.html)
-- 🗂 **종합 정리:** [IBM 기업 AI 조사 (2025~2026)](docs/posts/2025-2026-ibm-ai-research.html)
-
-
 ### Stanford HAI
 
 <sub>대학</sub>
@@ -171,12 +187,13 @@
 | 회계·컨설팅 | PwC · KPMG · EY |
 | 리서치 | Gartner |
 | 대학 | Stanford HAI · Wharton Human-AI Research |
-| 국제기구 | World Economic Forum |
+| 국제기구 | World Economic Forum · OECD |
 | 기술기업 | Microsoft · LinkedIn · IBM · Google Cloud |
 | 벤처캐피털 | Menlo Ventures |
+| 비영리 연구기관 | The Conference Board |
 | 연구 프로젝트 | MIT Media Lab · Project NANDA |
 
-기관에 따라 같은 질문의 답이 크게 달라집니다. 'AI로 성과를 낸 조직' 비율이 **5%에서 97%까지** 벌어지고, 특히 AI 제품이나 인프라를 파는 기업의 조사에서 수치가 일관되게 높습니다. 자세한 비교는 [통합 전망 글](docs/posts/2025-2026-enterprise-ai-adoption-research.html)에 있습니다.
+기관에 따라 같은 질문의 답이 크게 달라집니다. 'AI로 성과를 낸 조직' 비율이 **4%에서 97%까지** 벌어지고, 특히 AI 제품이나 인프라를 파는 기업의 조사에서 수치가 일관되게 높습니다. 자세한 비교는 [통합 전망 글](docs/posts/2025-2026-enterprise-ai-adoption-research.html)에 있습니다.
 
 ---
 
