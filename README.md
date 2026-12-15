@@ -13,10 +13,10 @@
 | | 계층 | 무엇을 담는가 | 편수 |
 | --- | --- | --- | --- |
 | 🔵 | **통합 전망** | 여러 기관의 수치를 나란히 놓고 비교 | 1 |
-| 🟢 | **기관 종합** | 한 기관이 2025~2026년에 낸 보고서를 한 흐름으로 | 10 |
-| 🟠 | **개별 보고서** | 보고서 한 편씩. 원문 링크와 조사 방법, 한계까지 | 31 |
+| 🟢 | **기관 종합** | 한 기관이 2025~2026년에 낸 보고서를 한 흐름으로 | 11 |
+| 🟠 | **개별 보고서** | 보고서 한 편씩. 원문 링크와 조사 방법, 한계까지 | 34 |
 
-목록은 **원문 발행일 최신순**으로 정렬합니다. **매월 1일과 15일에 새 보고서를 검색해 자동으로 추가**하고 기존 페이지를 갱신합니다. 마지막 갱신은 2026-12-01입니다.
+목록은 **원문 발행일 최신순**으로 정렬합니다. **매월 1일과 15일에 새 보고서를 검색해 자동으로 추가**하고 기존 페이지를 갱신합니다. 마지막 갱신은 2026-12-15입니다.
 
 ---
 
@@ -24,13 +24,45 @@
 
 전체 지형을 한 장에 담았습니다.
 
-- `2026-11` [기업 AI 도입 현황 비교 (2025~2026)](docs/posts/2025-2026-enterprise-ai-adoption-research.html) · 기관 17곳 비교
+- `2026-12` [기업 AI 도입 현황 비교 (2025~2026)](docs/posts/2025-2026-enterprise-ai-adoption-research.html) · 기관 17곳 비교
 
 ---
 
 ## 🟢 기관 종합 · 🟠 개별 보고서
 
 기관별로 묶었고, 최근에 보고서를 낸 기관이 위에 옵니다. 보고서가 둘 이상인 기관에는 종합 정리가 함께 있습니다.
+
+### Gartner
+
+<sub>리서치</sub>
+
+- `2026-12` [가트너 I&O 조사: AI 파일럿 단계 35%](docs/posts/2026-12-gartner-io-ai-pilot-phase.html)
+- `2026-11` [가트너 고객 서비스 AI: 기대 ROI 달성 4%](docs/posts/2026-11-gartner-customer-service-ai-roi.html)
+- `2026-10` [가트너 2027 CIO 조사: AI 가치 13%](docs/posts/2026-10-gartner-cio-survey-ai-value.html)
+- `2026-07` [가트너 에이전틱 AI와 SaaS 지출 2,340억 달러](docs/posts/2026-07-gartner-agentic-saas-spend-at-risk.html)
+- `2025-06` [가트너 에이전틱 AI 프로젝트 취소 전망](docs/posts/2025-06-gartner-agentic-ai-project-cancellations.html)
+- 🗂 **종합 정리:** [가트너 기업 AI 조사와 전망 (2025~2026)](docs/posts/2025-2026-gartner-ai-research.html)
+
+
+### PwC
+
+<sub>회계·컨설팅</sub>
+
+- `2026-12` [PwC 2027 AI Benchmarking](docs/posts/2026-12-pwc-ai-benchmarking-2027.html)
+- `2026-06` [PwC Global AI Jobs Barometer 2026](docs/posts/2026-06-pwc-ai-jobs-barometer-2026.html)
+- `2026-04` [PwC 2026 AI Performance Study](docs/posts/2026-04-pwc-ai-performance-study.html)
+- `2026-01` [PwC 29th Global CEO Survey](docs/posts/2026-01-pwc-global-ceo-survey-29th.html)
+- 🗂 **종합 정리:** [PwC 기업 AI 조사 (2025~2026)](docs/posts/2025-2026-pwc-ai-research.html)
+
+
+### EY
+
+<sub>회계·컨설팅</sub>
+
+- `2026-12` [EY Trust in Agentic AI (2026)](docs/posts/2026-12-ey-trust-in-agentic-ai.html)
+- `2026-07` [EY AI Pulse Survey](docs/posts/2025-2026-ey-ai-pulse-survey.html)
+- 🗂 **종합 정리:** [EY 기업 AI 조사 (2025~2026)](docs/posts/2025-2026-ey-ai-research.html)
+
 
 ### The Conference Board
 
@@ -54,17 +86,6 @@
 <sub>국제기구</sub>
 
 - `2026-11` [OECD Digital Economy and Society Outlook 2026](docs/posts/2026-11-oecd-digital-economy-outlook.html)
-
-
-### Gartner
-
-<sub>리서치</sub>
-
-- `2026-11` [가트너 고객 서비스 AI: 기대 ROI 달성 4%](docs/posts/2026-11-gartner-customer-service-ai-roi.html)
-- `2026-10` [가트너 2027 CIO 조사: AI 가치 13%](docs/posts/2026-10-gartner-cio-survey-ai-value.html)
-- `2026-07` [가트너 에이전틱 AI와 SaaS 지출 2,340억 달러](docs/posts/2026-07-gartner-agentic-saas-spend-at-risk.html)
-- `2025-06` [가트너 에이전틱 AI 프로젝트 취소 전망](docs/posts/2025-06-gartner-agentic-ai-project-cancellations.html)
-- 🗂 **종합 정리:** [가트너 기업 AI 조사와 전망 (2025~2026)](docs/posts/2025-2026-gartner-ai-research.html)
 
 
 ### Menlo Ventures
@@ -118,23 +139,6 @@
 <sub>기술기업 (AI 판매)</sub>
 
 - `2026-07` [Google Cloud ROI of AI 2025 · 2026](docs/posts/2025-2026-google-cloud-roi-of-ai.html)
-
-
-### EY
-
-<sub>회계·컨설팅</sub>
-
-- `2026-07` [EY AI Pulse Survey](docs/posts/2025-2026-ey-ai-pulse-survey.html)
-
-
-### PwC
-
-<sub>회계·컨설팅</sub>
-
-- `2026-06` [PwC Global AI Jobs Barometer 2026](docs/posts/2026-06-pwc-ai-jobs-barometer-2026.html)
-- `2026-04` [PwC 2026 AI Performance Study](docs/posts/2026-04-pwc-ai-performance-study.html)
-- `2026-01` [PwC 29th Global CEO Survey](docs/posts/2026-01-pwc-global-ceo-survey-29th.html)
-- 🗂 **종합 정리:** [PwC 기업 AI 조사 (2025~2026)](docs/posts/2025-2026-pwc-ai-research.html)
 
 
 ### Microsoft & LinkedIn
